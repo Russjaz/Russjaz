@@ -12,7 +12,7 @@ My portfolio focuses on Microsoft Azure, Windows Server, Linux, Docker, and Infr
 
 ### ☁ Azure Static Website
 
-Built and deployed a static website using Azure Storage. This project introduced me to Azure cloud services, storage accounts, and static website hosting.
+Built and deployed a static website using Azure Storage. This project introduced me to Azure storage accounts, and static website hosting.
 
 🔗 https://github.com/Russjaz/azure-static-website
 
